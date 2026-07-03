@@ -33,7 +33,7 @@ Grief reports are kept private where possible — updates on those are sent via 
 
 ## Links
 
-- **Discord:** https://discord.gg/pridevr *(replace with your actual invite link)*
+- **Discord:** https://discord.gg/pridevr 
 - **Website:** https://pridevr.community
 
 ## Status
